@@ -1,0 +1,50 @@
+{
+    events: [
+        {
+          id: 1,
+          name: "Maillots CAN 2025",
+          image: img1,
+          prix: "99DT",
+          colors: [
+            { name: "Blanc", value: "#FFFFFF", image: img1 },
+            { name: "Rouge", value: "#F62A2D", image: red },
+            { name: "Jaune", value: "#F7840F", image: yellow },
+          ],
+        },
+        {
+          id: 2,
+          name: "Cashcole Supporter",
+          image: img2,
+          prix: "15DT",
+          colors: [{ name: "Rouge", value: "#F62A2D", image: img2 }],
+        },
+        {
+          id: 3,
+          name: "Casquette Supporter",
+          image: img3,
+          prix: "20DT",
+          colors: [{ name: "Rouge", value: "#F62A2D", image: img3 }],
+        },
+        {
+          id: 4,
+          name: "Coupe Supporter",
+          image: img4,
+          prix: "20DT",
+          colors: [
+            { name: "Rouge", value: "#F62A2D", image: img4 },
+            { name: "Noir", value: "#000000", image: img4v2 },
+          ],
+        },
+        {
+          id: 5,
+          name: "Braclet Supporter",
+          image: img5,
+          prix: "5DT",
+          colors: [
+            { name: "Blanc", value: "#FFFFFF", image: img5v3 },
+            { name: "Rouge", value: "#F62A2D", image: img5 },
+            { name: "Noir", value: "#000000", image: img5v2 },
+          ],
+        },
+      ],
+}
